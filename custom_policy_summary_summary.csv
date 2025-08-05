@@ -1,0 +1,24 @@
+Metric,Value,Category
+Total_Amount,13503.05,Overall
+Average_Amount,1929.0071428571428,Overall
+Total_Transactions,7.0,Overall
+Auto Insurance_Total_Amount,3000.8,Product
+Auto Insurance_Transaction_Count,2.0,Product
+Business Insurance_Total_Amount,3500.8,Product
+Business Insurance_Transaction_Count,1.0,Product
+Health Insurance_Total_Amount,1500.0,Product
+Health Insurance_Transaction_Count,1.0,Product
+Home Insurance_Total_Amount,4701.2,Product
+Home Insurance_Transaction_Count,2.0,Product
+Life Insurance_Total_Amount,800.25,Product
+Life Insurance_Transaction_Count,1.0,Product
+Central_Total_Amount,3500.8,Region
+Central_Transaction_Count,1.0,Region
+East_Total_Amount,800.25,Region
+East_Transaction_Count,1.0,Region
+North_Total_Amount,3000.8,Region
+North_Transaction_Count,2.0,Region
+South_Total_Amount,4701.2,Region
+South_Transaction_Count,2.0,Region
+West_Total_Amount,1500.0,Region
+West_Transaction_Count,1.0,Region
